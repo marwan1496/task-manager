@@ -1,5 +1,5 @@
 const mongoose = require('mongoose')
-const connectionDBURL = "mongodb://127.0.0.1:27017/task-manager-api"
+const connectionDBURL = process.env.MONGODB_URL
 
 mongoose.connect(connectionDBURL,{
     useNewUrlParser: true,
